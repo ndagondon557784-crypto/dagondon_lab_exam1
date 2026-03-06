@@ -1,0 +1,42 @@
+<?php
+session_start();
+
+if(!isset($_SESSION['students'])){
+    $_SESSION['students'] = [];
+}
+
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Records</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Student Records</h2>
+
+<a href="create.php">
+<button>Add Student</button>
+</a>
+
+<br><br>
+
+<?php
+
+if(count($_SESSION['students']) == 0){
+    echo "No records found.";
+}
+
+foreach($_SESSION['students'] as $student){
+    echo "<div class='card'>";
+    echo $student;
+    echo "</div>";
+}
+
+?>
+
+</body>
+</html>

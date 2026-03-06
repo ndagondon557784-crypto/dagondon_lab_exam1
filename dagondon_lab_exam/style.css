@@ -1,0 +1,22 @@
+body{
+    font-family: Arial;
+    width: 500px;
+    margin: auto;
+}
+
+input{
+    display: block;
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+button{
+    padding: 8px 15px;
+}
+
+.card{
+    border:1px solid #ccc;
+    padding:10px;
+    margin-bottom:10px;
+}
